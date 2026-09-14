@@ -22,6 +22,17 @@ The analysed framework is an iOS arm64 `TalsecRuntime` 6.14.1 binary with SHA-25
 e5d412ae510275cd34b90e9c79d221c51a8ce046bdd49303a0e6d0aed9444ea9
 ```
 
+## Source application
+
+| Field | Value |
+|---|---|
+| Bundle ID | 📦 `ru.dixy.release` |
+| Application version | 🛠️ `4.13.1+1201` |
+| App Store | 🔗 [apps.apple.com/app/id1411447398](https://apps.apple.com/app/id1411447398) |
+| Framework path | `Runner.app/Frameworks/TalsecRuntime.framework/TalsecRuntime` |
+
+The bundle identifier and version were verified from the extracted application's `Info.plist`. The repository does not distribute the application or framework binary.
+
 The analysis follows calls from imported APIs and direct system calls to a `SecurityThreat` event and then to the registered public handler.
 
 | Threat event | Confirmed evidence path |
@@ -49,6 +60,7 @@ flowchart LR
 | Path | Purpose |
 |---|---|
 | [docs/import-to-detector-map.md](docs/import-to-detector-map.md) | Primary evidence record: import → wrapper → detector → event |
+| [docs/detector-checkpoints.md](docs/detector-checkpoints.md) | Exact safe predicates, primary RVAs, and dispatch checkpoints |
 | [docs/xor-and-string-obfuscation.md](docs/xor-and-string-obfuscation.md) | Confirmed XOR decoder and separate Swift string construction mechanism |
 | [docs/runtime-verification.md](docs/runtime-verification.md) | Controlled callback-test protocol and interpretation rules |
 | [docs/source-and-version-notes.md](docs/source-and-version-notes.md) | Official-source comparison and byte-identity caveats |

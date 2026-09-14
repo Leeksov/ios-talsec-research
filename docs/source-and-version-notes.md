@@ -4,11 +4,17 @@
 
 | Item | Value |
 |---|---|
+| Source application bundle ID | `ru.dixy.release` |
+| Source application version | `4.13.1+1201` |
+| Source application App Store page | [id1411447398](https://apps.apple.com/app/id1411447398) |
+| Binary location in application | `Runner.app/Frameworks/TalsecRuntime.framework/TalsecRuntime` |
 | Analysed framework version | 6.14.1 |
 | Analysed framework SHA-256 | `e5d412ae510275cd34b90e9c79d221c51a8ce046bdd49303a0e6d0aed9444ea9` |
 | Architecture | arm64 |
 | Minimum OS in sample Info.plist | iOS 13.0 |
 | Static-analysis state | IDA auto-analysis settled with no newly added functions across two checks |
+
+The application identity and version were read from the extracted `Runner.app/Info.plist`: `CFBundleIdentifier=ru.dixy.release`, `CFBundleShortVersionString=4.13.1`, and `CFBundleVersion=1201`.
 
 ## Official comparison material
 
