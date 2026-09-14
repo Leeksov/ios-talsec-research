@@ -11,9 +11,6 @@ Static import-to-detector mapping and runtime-observability tooling for one iOS 
 
 </div>
 
-> [!IMPORTANT]
-> This is a research record, not a bypass guide. It documents what the sample observes and how to verify callbacks without modifying the target or falsifying detector results.
-
 ## What is established
 
 The analysed framework is an iOS arm64 `TalsecRuntime` 6.14.1 binary with SHA-256:
