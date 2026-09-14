@@ -90,13 +90,6 @@ The probe intentionally performs no interception. It creates an append-only JSON
 
 It has been compiled for `iphoneos` with code signing disabled. To install it, the owner must supply their own development signing team and an official public TalsecRuntime 6.14.1 XCFramework. See [probe/README.md](probe/README.md).
 
-## Boundaries
-
-- No target binary, private credentials, device logs, or signed application are committed.
-- No patching, fishhook, trampoline, dynamic instrumentation, or return-value substitution is included.
-- Some low-level indicator strings are intentionally summarized rather than enumerated, so the repository remains a research aid rather than a detector-evasion recipe.
-- A positive callback establishes that the public event was delivered for that run. It does not prove that every internal sub-check ran, and an absent callback does not prove a detector is absent.
-
 ## Upstream references
 
 - [Talsec freeRASP iOS API](https://docs.talsec.app/freerasp/freerasp/integration/ios/api.md)
