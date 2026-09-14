@@ -54,6 +54,7 @@ flowchart LR
 | [docs/source-and-version-notes.md](docs/source-and-version-notes.md) | Official-source comparison and byte-identity caveats |
 | [strings/README.md](strings/README.md) | String-inventory scope, counts, encodings, and publication boundary |
 | [strings/xor-callsite-manifest.md](strings/xor-callsite-manifest.md) | Address-level XOR evidence manifest with safe redaction |
+| [strings/plaintext-evidence.md](strings/plaintext-evidence.md) | Verified non-sensitive decoded values and redacted detector-input proof |
 | [probe](probe) | Self-contained observation-only XcodeGen project |
 | [scripts/validate_observation.py](scripts/validate_observation.py) | JSONL journal validator |
 | [diagrams](diagrams) | Editable Mermaid source diagrams |
