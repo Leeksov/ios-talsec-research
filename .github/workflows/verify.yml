@@ -1,0 +1,23 @@
+name: Verify repository artifacts
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Python validator syntax
+        run: python3 -m py_compile scripts/validate_observation.py
+      - name: Check required research documents
+        run: |
+          test -f README.md
+          test -f docs/import-to-detector-map.md
+          test -f docs/runtime-verification.md
+          test -f docs/xor-and-string-obfuscation.md
+          test -f probe/project.yml

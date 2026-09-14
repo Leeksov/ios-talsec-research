@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+probe/Frameworks/
+probe/TalsecRuntimeProbe.xcodeproj/
+*.jsonl
+*.mobileprovision
+__pycache__/

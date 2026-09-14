@@ -1,0 +1,26 @@
+name: TalsecRuntimeProbe
+options:
+  minimumXcodeGenVersion: 2.38.0
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    SWIFT_VERSION: "5.0"
+targets:
+  TalsecRuntimeProbe:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: Sources
+    dependencies:
+      - framework: Frameworks/TalsecRuntime.xcframework
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.example.talsec-runtime-probe
+        PRODUCT_NAME: TalsecRuntimeProbe
+        INFOPLIST_FILE: Sources/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        CODE_SIGNING_ALLOWED: YES
+        TARGETED_DEVICE_FAMILY: "1"

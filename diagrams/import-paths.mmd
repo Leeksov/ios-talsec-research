@@ -1,0 +1,18 @@
+flowchart TD
+    Sysctl[_sysctl] --> Debug[Debugger coordinator]
+    Sysctl --> Simulator[Simulator detector]
+    Fork[_fork / spawn] --> Privileged[Privileged-access aggregate]
+    Raw[Raw SVC file probes] --> Privileged
+    DyldName[_dyld_get_image_name] --> Hooks[Loaded-image scan]
+    DyldHeader[_dyld_get_image_header] --> Store[Distribution provenance]
+    Security[Security.framework] --> Device[Device binding / Secure Enclave]
+    Network[NWConnection UDP] --> Time[NTP time check]
+    UIKit[UIKit notifications] --> Capture[Screen capture events]
+    Debug --> Tag2[tag 2]
+    Simulator --> Tag6[tag 6]
+    Privileged --> Tag1[tag 1]
+    Hooks --> Tag3[tag 3]
+    Store --> Tag11[tag 11]
+    Device --> Tags7_9[tags 7 / 9]
+    Time --> Tag14[tag 14]
+    Capture --> Tags12_13[tags 12 / 13]
