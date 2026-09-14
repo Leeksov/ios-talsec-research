@@ -1,10 +1,10 @@
 flowchart LR
-    Start[Talsec.start(config)] --> Init[Runtime init]
-    Init --> Scan[Initial detector coordinator]
-    Scan --> Evidence[Evidence arrays / measurements]
-    Evidence --> Tag[SecurityThreat tag]
-    Tag --> Dispatch[SecurityThreatCenter]
-    Dispatch --> Main[main queue]
-    Main --> Handler[SecurityThreatHandler]
-    Init --> Periodic[Periodic scheduler]
+    Start["Talsec.start(config)"] --> Init["Runtime init"]
+    Init --> Scan["Initial detector coordinator"]
+    Scan --> Evidence["Evidence arrays / measurements"]
+    Evidence --> Tag["SecurityThreat tag"]
+    Tag --> Dispatch["SecurityThreatCenter"]
+    Dispatch --> Main["main queue"]
+    Main --> Handler["SecurityThreatHandler"]
+    Init --> Periodic["Periodic scheduler"]
     Periodic --> Scan
