@@ -1,10 +1,12 @@
 # String inventory
 
-## Why there is no `all-strings.txt`
+## Scope update (2026-09-14)
 
-The repository deliberately does not publish a complete raw or decoded string dump. In this sample, some decoded values are direct detector indicators. Publishing them as a ready-to-search list would turn a research archive into a concrete detector-evasion catalogue.
+The earlier redaction decision ("no decoded corpus in this repository") has been superseded by the repository owner: the complete decoded XOR corpus, the key, the algorithm, and the scalar-constructed markers are now published in [decoded-xor-corpus.md](decoded-xor-corpus.md) as the companion to the reference bypass tweak in [tweak/](../tweak/README.md). The inventory below remains accurate; the older redacted evidence files ([xor-callsite-manifest.md](xor-callsite-manifest.md), [plaintext-evidence.md](plaintext-evidence.md)) are retained for provenance.
 
-This folder records the scope, counts, and construction methods so another researcher can evaluate coverage without receiving a preprocessed indicator corpus.
+## Why the raw dump is still not committed
+
+A complete raw/decoded string dump of every segment is still not committed: only indicator-relevant values (the XOR decoder's callsite corpus and the scalar markers) are published, each with its address, so reviewers can regenerate and diff the rest locally.
 
 ## Inventory measurements
 
@@ -56,4 +58,4 @@ See [the event map](../docs/import-to-detector-map.md#event-representation) for 
 
 ## Reproducibility boundary
 
-If a reviewer possesses the same authorised sample, they can regenerate a local raw dump and compare its count, SHA-256, and offsets with this inventory. See [xor-callsite-manifest.md](xor-callsite-manifest.md) for the address-level evidence. Do not commit the resulting raw dump, decrypted strings, signing assets, or device-specific logs to this repository.
+If a reviewer possesses the same authorised sample, they can regenerate a local raw dump and compare its count, SHA-256, and offsets with this inventory. See [xor-callsite-manifest.md](xor-callsite-manifest.md) for the address-level evidence and [decoded-xor-corpus.md](decoded-xor-corpus.md) for the published decode. Do not commit raw dumps, signing assets, or device-specific logs to this repository.

@@ -30,7 +30,7 @@ e5d412ae510275cd34b90e9c79d221c51a8ce046bdd49303a0e6d0aed9444ea9
 
 The bundle identifier and version were verified from the extracted application's `Info.plist`. The repository does not distribute the application or framework binary.
 
-The analysis follows calls from imported APIs and direct system calls to a `SecurityThreat` event and then to the registered public handler.
+The analysis follows calls from imported APIs and direct system calls to a `SecurityThreat` event and then to the registered public handler. The 2026-09-14 pass additionally recovered every concealed detector input ([decoded corpus](strings/decoded-xor-corpus.md)) and ships a reference implementation that neutralises the concealment-relevant checkpoints ([tweak](tweak/README.md)).
 
 | Threat event | Confirmed evidence path |
 |---|---|
@@ -58,12 +58,15 @@ flowchart LR
 |---|---|
 | [docs/import-to-detector-map.md](docs/import-to-detector-map.md) | Primary evidence record: import → wrapper → detector → event |
 | [docs/detector-checkpoints.md](docs/detector-checkpoints.md) | Exact safe predicates, primary RVAs, and dispatch checkpoints |
+| [docs/detector-verification-2026-09-14.md](docs/detector-verification-2026-09-14.md) | Second verification pass: full predicate recovery, confirmed-absent list |
 | [docs/xor-and-string-obfuscation.md](docs/xor-and-string-obfuscation.md) | Confirmed XOR decoder and separate Swift string construction mechanism |
 | [docs/runtime-verification.md](docs/runtime-verification.md) | Controlled callback-test protocol and interpretation rules |
 | [docs/source-and-version-notes.md](docs/source-and-version-notes.md) | Official-source comparison and byte-identity caveats |
-| [strings/README.md](strings/README.md) | String-inventory scope, counts, encodings, and publication boundary |
+| [strings/README.md](strings/README.md) | String-inventory scope, counts, encodings |
 | [strings/xor-callsite-manifest.md](strings/xor-callsite-manifest.md) | Address-level XOR evidence manifest with safe redaction |
 | [strings/plaintext-evidence.md](strings/plaintext-evidence.md) | Verified non-sensitive decoded values and redacted detector-input proof |
+| [strings/decoded-xor-corpus.md](strings/decoded-xor-corpus.md) | Decoded XOR corpus: key, algorithm, all 17 callsites, scalar markers |
+| [tweak/](tweak/README.md) | TalsecVeil: reference Theos bypass tweak (fishhook + raw svc trampolines, C++) |
 | [probe](probe) | Self-contained observation-only XcodeGen project |
 | [scripts/validate_observation.py](scripts/validate_observation.py) | JSONL journal validator |
 | [diagrams](diagrams) | Editable Mermaid source diagrams |

@@ -1,0 +1,9 @@
+Package: com.leeksov.talsecveil
+Name: TalsecVeil
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Research reference bypass for the jailbreak-detection checkpoints of TalsecRuntime 6.14.1 (fishhook GOT rebinds plus raw svc trampolines). Repository: github.com/Leeksov/ios-talsec-research
+Maintainer: Leeksov
+Author: Leeksov
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.7000)

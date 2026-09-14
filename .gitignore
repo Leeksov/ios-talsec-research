@@ -10,3 +10,6 @@ probe/TalsecRuntimeProbe.xcodeproj/
 *.jsonl
 *.mobileprovision
 __pycache__/
+.theos/
+*.dylib
+*.deb
