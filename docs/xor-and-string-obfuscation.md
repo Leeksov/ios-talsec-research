@@ -12,7 +12,7 @@ XOR obfuscation is confirmed in this sample. It is not the only string-construct
 
 ## XOR decoder
 
-`0x5704` walks an input buffer, XORs each byte with a byte from a static repeated key block at `0x21D714`, and writes a NUL-terminated output buffer. There are sixteen static call sites:
+`0x5704` walks an input buffer, XORs each byte with a byte from a static repeated key block at `0x21D714`, and writes a NUL-terminated output buffer. There are seventeen static call sites:
 
 - thirteen low-level filesystem probe wrappers;
 - one loopback network helper;

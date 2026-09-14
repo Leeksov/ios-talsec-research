@@ -15,7 +15,7 @@ This folder records the scope, counts, and construction methods so another resea
 | Printable absolute-path-like sequences | 29 | same raw scan; not all are detector inputs |
 | TalsecRuntime text mentions | 56 | same raw scan |
 | OpenSSL text mentions | 68 | same raw scan |
-| XOR decoder call sites | 16 | xref analysis of `0x5704` |
+| XOR decoder call sites | 17 | xref analysis of `0x5704` |
 | Direct low-level path-probe wrappers | 13 | code range `0x4000`–`0x4888` |
 
 The two total-string counts intentionally differ. IDA recognizes strings from more than one representation; `strings(1)` only reports printable contiguous byte runs.
@@ -28,7 +28,7 @@ The two total-string counts intentionally differ. IDA recognizes strings from mo
 | Framework and protocol names | Swift reflection / mangled names | `SecurityThreatCenter`, detector type names | architecture mapping |
 | Third-party library text | regular contiguous strings | OpenSSL and networking internals | dependency attribution |
 | Fragmented Swift markers | scalar conversion + `String.append` | `0x5EB1C` callers | loaded-image detector analysis |
-| XOR-decoded C strings | bytewise decoder `0x5704` | 16 xrefs; output buffers passed to probes | protected detector inputs |
+| XOR-decoded C strings | bytewise decoder `0x5704` | 17 xrefs; output buffers passed to probes | protected detector inputs |
 
 ## Public event vocabulary
 
@@ -56,4 +56,4 @@ See [the event map](../docs/import-to-detector-map.md#event-representation) for 
 
 ## Reproducibility boundary
 
-If a reviewer possesses the same authorised sample, they can regenerate a local raw dump and compare its count, SHA-256, and offsets with this inventory. Do not commit the resulting raw dump, decrypted strings, signing assets, or device-specific logs to this repository.
+If a reviewer possesses the same authorised sample, they can regenerate a local raw dump and compare its count, SHA-256, and offsets with this inventory. See [xor-callsite-manifest.md](xor-callsite-manifest.md) for the address-level evidence. Do not commit the resulting raw dump, decrypted strings, signing assets, or device-specific logs to this repository.
